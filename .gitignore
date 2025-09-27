@@ -6,10 +6,10 @@
 # Xcode
 build/
 DerivedData/
-*.xcodeproj
 *.xcworkspace
 *.xcscheme
 *.xcuserdatad
+UserInterfaceState.xcuserstate
 
 # Swift Package Manager
 .build/
