@@ -1,6 +1,6 @@
 # Implementation Plan
 
-- [x] 1. Set up project structure and Core Data foundation
+- [ ] 1. Set up project structure and Core Data foundation
   - Create new SwiftUI iOS project in Xcode
   - Add Core Data model file with Habit and CompletionRecord entities
   - Set up PersistenceController for Core Data stack
